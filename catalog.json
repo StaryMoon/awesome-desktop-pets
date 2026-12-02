@@ -145,5 +145,12 @@
     "category": "ai-companion",
     "stack": "Python",
     "note": "Python desktop pet experiment with ChatGPT support."
+  },
+  {
+    "name": "diypets",
+    "url": "https://github.com/smresponsibilities/diypets",
+    "category": "ai-coding-pet",
+    "stack": "Rust",
+    "note": "Cross-platform desktop mascot engine with a native MCP server, multi-pet herds, and a 2D/SVG pet studio."
   }
 ]
