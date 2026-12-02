@@ -36,6 +36,7 @@ Builder notes: [docs/builder-guide.md](docs/builder-guide.md)
 | [AI-Girlfriend-Desktop-Pet](https://github.com/DD-MASTERT/AI-Girlfriend-Desktop-Pet) | Python | Live2D AI desktop pet with speech, screen recognition, and multiple model backends. |
 | [yuns-desktop-pet](https://github.com/JianguSheng/yuns-desktop-pet) | JavaScript | Electron AI pet assistant with multi-model chat, MCP tools, and vision analysis. |
 | [chatgpt-desktopPet](https://github.com/kirbystudy/chatgpt-desktopPet) | JavaScript | Electron + Live2D desktop pet with ChatGPT support. |
+| [diypets](https://github.com/smresponsibilities/diypets) | Rust | Cross-platform desktop mascot engine with a native MCP server, multi-pet herds, and a 2D/SVG pet studio. |
 | [DesktopPet](https://github.com/xccds/DesktopPet) | GDScript | Godot desktop pet with AI-powered chat. |
 
 ### Classic and Character Pets
