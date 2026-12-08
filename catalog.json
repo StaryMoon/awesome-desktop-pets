@@ -149,8 +149,8 @@
   {
     "name": "Coder-X15/DesktopPetShantae",
     "url": "https://github.com/Coder-X15/DesktopPetShantae",
-    "category": "ai-companion",
+    "category": "character-pet",
     "stack": "Python",
-    "note": "Python-based desktop pet based off on Shantae, the WayForward game character"
+    "note": "Pyside6-based desktop pet based off on Shantae, the WayForward game character (with AI capabilities)"
   }
 ]
