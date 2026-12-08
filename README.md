@@ -49,6 +49,7 @@ Builder notes: [docs/builder-guide.md](docs/builder-guide.md)
 | [VirtualCockroach](https://github.com/FerryYoungFan/VirtualCockroach) | ActionScript | Cockroach desktop pet. Weird, memorable, and very desktop-pet-coded. |
 | [Maltese_DesktopPet](https://github.com/Jimmmmmies/Maltese_DesktopPet) | Python | PyQt5 desktop pet themed around a small white dog character. |
 | [desktop-pet](https://github.com/datawhalechina/desktop-pet) | Python | Minimal desktop pet demo with Wenxin Yiyan and Raspberry Pi Pico. |
+| [Shantae Desktop Pet](https://github.com/Coder-X15/DesktopPetShantae) | Python | Desktop pet based off on WayForward's Shantae. |
 
 ### Runners and Frameworks
 

@@ -145,5 +145,12 @@
     "category": "ai-companion",
     "stack": "Python",
     "note": "Python desktop pet experiment with ChatGPT support."
+  },
+  {
+    "name": "Coder-X15/DesktopPetShantae",
+    "url": "https://github.com/Coder-X15/DesktopPetShantae",
+    "category": "character-pet",
+    "stack": "Python",
+    "note": "Pyside6-based desktop pet based off on Shantae, the WayForward game character (with AI capabilities)"
   }
 ]
