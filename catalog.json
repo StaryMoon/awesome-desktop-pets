@@ -145,5 +145,12 @@
     "category": "ai-companion",
     "stack": "Python",
     "note": "Python desktop pet experiment with ChatGPT support."
+  },
+  {
+    "name": "Kile",
+    "url": "https://github.com/oslsliams/desktop-pet",
+    "category": "character-pet",
+    "stack": "TypeScript",
+    "note": "Electron desktop pet for macOS and Windows that runs across your windows, handles file drops (convert, compress, merge PDFs) and learns new tricks from plain-English sentences, offline."
   }
 ]
