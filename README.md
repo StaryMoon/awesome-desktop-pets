@@ -49,6 +49,7 @@ Builder notes: [docs/builder-guide.md](docs/builder-guide.md)
 | [VirtualCockroach](https://github.com/FerryYoungFan/VirtualCockroach) | ActionScript | Cockroach desktop pet. Weird, memorable, and very desktop-pet-coded. |
 | [Maltese_DesktopPet](https://github.com/Jimmmmmies/Maltese_DesktopPet) | Python | PyQt5 desktop pet themed around a small white dog character. |
 | [desktop-pet](https://github.com/datawhalechina/desktop-pet) | Python | Minimal desktop pet demo with Wenxin Yiyan and Raspberry Pi Pico. |
+| [Kile](https://github.com/oslsliams/desktop-pet) | TypeScript | Electron desktop pet for macOS and Windows that runs across your windows, handles file drops (convert, compress, merge PDFs) and learns new tricks from plain-English sentences, offline. |
 
 ### Runners and Frameworks
 
