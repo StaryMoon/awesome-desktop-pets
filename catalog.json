@@ -140,6 +140,13 @@
     "note": "Minimal desktop pet demo with Wenxin Yiyan and Raspberry Pi Pico."
   },
   {
+    "name": "Pixel Banban",
+    "url": "https://github.com/yuzhang-zhong/banban-desktop-releases",
+    "category": "classic-pet",
+    "stack": "Windows x64",
+    "note": "Pixel calico that climbs windows, plays with toys and saves story progress locally. Binary releases and documentation only."
+  },
+  {
     "name": "Shirros/desktop-pet",
     "url": "https://github.com/Shirros/desktop-pet",
     "category": "ai-companion",
