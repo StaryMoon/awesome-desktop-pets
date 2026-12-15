@@ -69,6 +69,7 @@ Builder notes: [docs/builder-guide.md](docs/builder-guide.md)
 | [myCat](https://github.com/yumiaura/myCat) | Python | Qt overlay desktop cat with a strong small-tool vibe. |
 | [pet-therapy](https://github.com/raman0c17/pet-therapy) | macOS | Desktop pets for macOS. |
 | [3d-desktop-pet](https://github.com/zlmica/3d-desktop-pet) | Vue | 3D desktop pet experiment that is useful as a web-rendered widget reference. |
+| [Pixel Banban](https://github.com/yuzhang-zhong/banban-desktop-releases) | Windows x64 | Pixel calico that climbs windows, plays with toys and saves story progress locally. Binary releases and documentation only. |
 
 ## Builder Notes
 
