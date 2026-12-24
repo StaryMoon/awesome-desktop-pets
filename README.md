@@ -33,6 +33,7 @@ Builder notes: [docs/builder-guide.md](docs/builder-guide.md)
 | [clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) | JavaScript | Pixel desktop pet that watches Claude Code, Codex, Cursor, and other AI coding agents. |
 | [Agentic-Desktop-Pet](https://github.com/jihe520/Agentic-Desktop-Pet) | Python | Agentic desktop pet with LLM, memory, emotion, and RPG-style interaction. |
 | [MiniCPM-Desk-Pet](https://github.com/OpenBMB/MiniCPM-Desk-Pet) | JavaScript | Local-first desktop pet powered by MiniCPM. |
+| [NANAS Buddy](https://github.com/nanasbuddy/nanas-buddy-community) | C++ / Qt, Python | Windows 11 desktop pet with local AI chat, music reactions, and window perching. Free closed-source beta. |
 | [AI-Girlfriend-Desktop-Pet](https://github.com/DD-MASTERT/AI-Girlfriend-Desktop-Pet) | Python | Live2D AI desktop pet with speech, screen recognition, and multiple model backends. |
 | [yuns-desktop-pet](https://github.com/JianguSheng/yuns-desktop-pet) | JavaScript | Electron AI pet assistant with multi-model chat, MCP tools, and vision analysis. |
 | [chatgpt-desktopPet](https://github.com/kirbystudy/chatgpt-desktopPet) | JavaScript | Electron + Live2D desktop pet with ChatGPT support. |

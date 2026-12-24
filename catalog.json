@@ -28,6 +28,13 @@
     "note": "Local-first desktop pet powered by MiniCPM."
   },
   {
+    "name": "NANAS Buddy",
+    "url": "https://github.com/nanasbuddy/nanas-buddy-community",
+    "category": "local-ai-pet",
+    "stack": "C++ / Qt, Python",
+    "note": "Windows 11 desktop pet with local AI chat, music reactions, and window perching. Free closed-source beta."
+  },
+  {
     "name": "Ark-Pets",
     "url": "https://github.com/isHarryh/Ark-Pets",
     "category": "character-pet",
