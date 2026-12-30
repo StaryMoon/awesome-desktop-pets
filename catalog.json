@@ -91,6 +91,13 @@
     "note": "Framework-style project for making personal desktop pets."
   },
   {
+    "name": "Desk Spiders",
+    "url": "https://github.com/VoievodinDmytro/desk-spiders",
+    "category": "classic-pet",
+    "stack": "Rust",
+    "note": "Eight kinds of spiders made of ASCII characters that walk over your windows, hunt flies, spin webs and dance."
+  },
+  {
     "name": "VirtualCockroach",
     "url": "https://github.com/FerryYoungFan/VirtualCockroach",
     "category": "novelty-pet",
