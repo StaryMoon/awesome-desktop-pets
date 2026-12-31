@@ -67,6 +67,7 @@ Builder notes: [docs/builder-guide.md](docs/builder-guide.md)
 |---|---|---|
 | [DailyDesk](https://github.com/StaryMoon/DailyDesk) | Swift/AppKit | macOS glass desktop planner with recurring tasks, desktop pin behavior, and a tiny desktop pet. |
 | [myCat](https://github.com/yumiaura/myCat) | Python | Qt overlay desktop cat with a strong small-tool vibe. |
+| [Paw-Paw](https://paw-paw.pet) | Swift/AppKit & C#/.NET | Free native macOS & Windows typing-reactive desktop pet with zero macOS Accessibility permissions, cross-platform friend visits (emotes + shared focus timers), and custom PNG pet/item uploads. |
 | [pet-therapy](https://github.com/raman0c17/pet-therapy) | macOS | Desktop pets for macOS. |
 | [3d-desktop-pet](https://github.com/zlmica/3d-desktop-pet) | Vue | 3D desktop pet experiment that is useful as a web-rendered widget reference. |
 
