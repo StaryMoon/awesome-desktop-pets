@@ -43,6 +43,7 @@ Builder notes: [docs/builder-guide.md](docs/builder-guide.md)
 | Project | Stack | Notes |
 |---|---|---|
 | [desktopPet](https://github.com/Adrianotiger/desktopPet) | C# | Modern eSheep-style desktop pet inspired by the 1995 original. |
+| [Catch Me If Iru Can](https://github.com/ranasrule/catch-me-if-iru-can) | Python / C# | Real-cat sprite pet: a Siamese chases the cursor, sniffs it, naps, and scratches the screen while you drag. Windows + Linux. |
 | [DesktopPet](https://github.com/huiyadanli/DesktopPet) | C# | Desktop pet inspired by Ukagaka / Sakura-style companions. |
 | [DesktopPet](https://github.com/WolfChen1996/DesktopPet) | Python | Friendly framework for making personal desktop pets. |
 | [Ark-Pets](https://github.com/isHarryh/Ark-Pets) | Java | Arknights desktop pets. |
