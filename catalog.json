@@ -145,5 +145,12 @@
     "category": "ai-companion",
     "stack": "Python",
     "note": "Python desktop pet experiment with ChatGPT support."
+  },
+  {
+    "name": "SqzyProMax/DesktopPet",
+    "url": "https://github.com/SqzyProMax/DesktopPet",
+    "category": "character-pet",
+    "stack": "C++",
+    "note": "Zero-dependency Win32 maid desktop pet with a built-in productivity panel (tasks, focus timer, daily word, quick tools); single ~580 KB exe."
   }
 ]
